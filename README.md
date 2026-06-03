@@ -15,6 +15,7 @@ without ever sending your actual password to any server.
 - ✅ Batch mode to analyse multiple credentials at once
 - ✅ Beautiful terminal UI built with Rich library
 
-**Check it out yourself 👇** 
+## Here Check it out yourself 👇
+ 
 https://pass-gurd-password-checker-updated.vercel.app/
----
+--- 
