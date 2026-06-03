@@ -4,9 +4,6 @@ A Python-powered password security tool that analyses password strength
 and checks for real-world data breaches using the HaveIBeenPwned API —
 without ever sending your actual password to any server.
 
-**Check it out yourself 👇** 
-https://pass-gurd-password-checker-updated.vercel.app/
----
 
 ## ✨ Features
 
@@ -18,3 +15,6 @@ https://pass-gurd-password-checker-updated.vercel.app/
 - ✅ Batch mode to analyse multiple credentials at once
 - ✅ Beautiful terminal UI built with Rich library
 
+**Check it out yourself 👇** 
+https://pass-gurd-password-checker-updated.vercel.app/
+---
